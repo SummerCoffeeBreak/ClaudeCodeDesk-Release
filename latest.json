@@ -1,22 +1,15 @@
 {
-  "app": "ClaudeCode Desk",
-  "version": "1.0.25",
-  "released_at": "2026-12-12",
-  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/tag/v1.0.25",
-  "notes": [
-    "设置里新增「关于」：能看到当前版本号，有新版本时直接在里面下载和安装。",
-    "检查更新在直连不通时会自动走本机的代理，不会再因为网络问题一直不提示。"
-  ],
+  "version": "1.0.26",
   "assets": {
     "win": {
-      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.25/ClaudeCode-Desk-Setup-v1.0.25-Windows.exe",
-      "sha256": "0c8ddb1e5e8de19b874e3b3603da522d27c85bb4c729ebfd667c40260d5a1d1c",
-      "size": 143308936
+      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.26/ClaudeCode-Desk-Setup-v1.0.26-Windows.exe",
+      "sha256": "aef4880e1730679f228dff1ee75c8e47fec84c27da5be95f10ec4a8a4e50406b",
+      "size": 143324605
     },
     "mac": {
-      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.25/ClaudeCode-Desk-v1.0.25-Mac.zip",
-      "sha256": "6bde666c6aaab55fc2e5fb330f883e5806be19a00faeffb5f886d64f1a4e3c15",
-      "size": 675625
+      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.26/ClaudeCode-Desk-v1.0.26-Mac.zip",
+      "sha256": "cb0689ac78c81110afe0debcacaeed12bc90ba6a0b309fcb05347ffafdaac47c",
+      "size": 686514
     }
   }
 }
